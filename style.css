@@ -11,3 +11,8 @@
 .qa-note summary>.qa-title{flex:1 1 0;min-width:0;transform:none;font-weight:600;line-height:1.35}.qa-note summary>span[aria-hidden=true]{flex:0 0 18px;text-align:center;align-self:center}
 @media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero h1{font-size:clamp(40px,11.4vw,68px)}.hero-art{height:clamp(315px,100vw,405px)}.orbit{max-width:calc(100% - 15px)}.socials{flex-wrap:wrap}}
+
+.wheel-visual{background:#f0b264;color:var(--ink)}.soli-visual{background:#bfe3d3;color:var(--ink)}
+.in-progress .section-heading>p,.in-progress .project-copy>p:not(.eyebrow),.in-progress dd{color:#c1c7b8}.in-progress .tags span{border-color:#5a6350;color:#d3d8c8}.in-progress details{border-color:#59614f}.in-progress .text-link:hover{color:var(--lime)}
+.in-progress .project-copy>p.project-status:not(.eyebrow){display:flex;align-items:center;font-size:13px;font-weight:600;color:var(--lime);margin:0}
+.in-progress .solisort .eyebrow:not(.solisort-lead){font-size:10px;color:#b6bbac}
